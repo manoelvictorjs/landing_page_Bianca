@@ -5,16 +5,18 @@ export default {
     extend: {
       colors: {
         brand: {
-          dark: '#0B162A',
-          DEFAULT: '#2F4C8E',
-          light: '#607AC4',
-          cream: '#FBF1EC',
+          dark: '#142B42',
+          DEFAULT: '#5B8BB5',
+          blue: '#4A7195',
+          light: '#8FB5D4',
+          cream: '#FBF7F0',
           gold: '#E8BE8C',
+          goldsoft: '#D9B27A',
         }
       },
       fontFamily: {
-        serif: ['Playfair Display', 'serif'],
-        sans: ['Inter', 'sans-serif'],
+        serif: ['"Playfair Display Variable"', '"Playfair Display"', 'Georgia', 'serif'],
+        sans: ['Inter', 'system-ui', 'sans-serif'],
       },
     },
   },

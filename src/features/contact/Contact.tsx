@@ -1,34 +1,39 @@
-import { siteContent } from '../../content/site';
+﻿import { siteContent } from '../../content/site';
+import { formatWhatsAppMessage } from '../../lib/whatsapp';
 
 export const Contact = () => {
+  const { address, hours, instagram } = siteContent.contact;
+
   return (
-    <footer className="py-24 px-8 bg-brand-dark text-brand-cream text-center border-t border-brand-cream/5">
-      <div className="max-w-4xl mx-auto space-y-12">
-        <h2 className="text-5xl md:text-6xl font-serif leading-tight">
-          Sua vez de <br />
-          <span className="italic text-brand-gold">brilhar</span>
+    <footer className="bg-brand-dark px-6 pb-[72px] pt-[60px] text-center text-brand-cream lg:pb-[88px] lg:pt-[111px]">
+      <div className="mx-auto max-w-[900px]">
+        <h2 className="font-serif text-[40px] font-bold leading-[1.0] tracking-[-0.01em] text-brand-cream sm:text-[56px]">
+          Sua vez de
+          <br />
+          <span className="font-medium italic text-[1.035em] text-brand">brilhar</span>
         </h2>
 
-        <div className="space-y-2 font-sans opacity-80">
-          <p>{siteContent.contact.address}</p>
-          <p>{siteContent.contact.hours}</p>
-          <p className="text-brand-gold">{siteContent.contact.instagram}</p>
-        </div>
-
-        <div className="pt-4">
-          <a 
-            href={`https://wa.me/${siteContent.contact.whatsapp.replace(/\D/g, '')}`}
+        <p className="mt-[22px] text-[15px] leading-[1.5] text-brand-cream">
+          {address} <span className="text-brand-cream/60">·</span> {hours}{' '}
+          <span className="text-brand-cream/60">·</span>{' '}
+          <a
+            href="https://instagram.com/biancasb_nails"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block px-12 py-4 bg-brand-gold text-brand-dark font-bold rounded-full hover:scale-105 transition-transform text-lg"
+            className="transition-colors hover:text-brand-gold"
           >
-            Chamar no WhatsApp →
+            {instagram}
           </a>
-        </div>
-        
-        <div className="pt-20 opacity-30 text-xs uppercase tracking-widest">
-          © {new Date().getFullYear()} {siteContent.hero.name} • Todos os direitos reservados
-        </div>
+        </p>
+
+        <a
+          href={formatWhatsAppMessage([])}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-[31px] inline-flex h-[56px] w-[300px] items-center justify-center gap-[8px] rounded-full bg-brand-gold text-[16px] font-semibold text-brand-dark transition-all duration-300 hover:-translate-y-0.5 hover:brightness-[1.04]"
+        >
+          Chamar no WhatsApp <span aria-hidden="true">→</span>
+        </a>
       </div>
     </footer>
   );

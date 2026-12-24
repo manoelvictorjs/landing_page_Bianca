@@ -1,25 +1,29 @@
-import { motion } from 'motion/react';
-
 const services = ['Gel', 'Francesinha', 'Nail art', 'Cromado', 'Alongamento'];
 
-export const GoldenBand = () => {
-  return (
-    <div className="bg-brand-gold py-4 overflow-hidden border-y border-brand-dark/10">
-      <motion.div 
-        animate={{ x: [0, -1000] }}
-        transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-        className="flex whitespace-nowrap gap-12"
-      >
-        {[...Array(10)].map((_, i) => (
-          <div key={i} className="flex gap-12 items-center">
-            {services.map((service) => (
-              <span key={service} className="text-brand-dark font-serif text-xl italic font-medium flex items-center gap-4">
-                {service} <span className="not-italic text-sm">✦</span>
-              </span>
-            ))}
-          </div>
+const Star = () => (
+  <svg
+    viewBox="0 0 20 21"
+    aria-hidden="true"
+    className="ml-[7px] mr-[4px] inline-block h-[17px] w-[16.5px] shrink-0 align-[-1px] md:ml-[10px] md:mr-[6px] md:h-[21px] md:w-[20px] md:align-[-3px]"
+  >
+    <path
+      d="M10 0 C 11.2 6.3 13.9 8.9 20 10.5 C 13.9 12.1 11.2 14.7 10 21 C 8.8 14.7 6.1 12.1 0 10.5 C 6.1 8.9 8.8 6.3 10 0 Z"
+      fill="currentColor"
+    />
+  </svg>
+);
+
+export const GoldenBand = () => (
+  <div className="overflow-hidden border-y border-brand-dark/10 bg-brand-gold py-[9px] text-brand-dark md:py-[20px]">
+    <div className="relative -top-[0.5px] flex justify-start whitespace-nowrap pl-[0.5px] font-serif text-[42px] font-extrabold italic leading-[42px] tracking-[-0.004em] md:-top-[3px] md:justify-center md:pl-0 md:text-[28px] md:leading-[38px] md:tracking-[-0.025em]">
+      <span className="inline-flex items-center">
+        {services.map((service, index) => (
+          <span key={service} className="inline-flex items-center">
+            {index > 0 && <Star />}
+            {service}
+          </span>
         ))}
-      </motion.div>
+      </span>
     </div>
-  );
-};
+  </div>
+);

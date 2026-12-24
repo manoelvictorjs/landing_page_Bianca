@@ -3,7 +3,12 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
-    @apply bg-[#FBF1EC] text-[#0B162A] font-sans antialiased;
+    @apply bg-brand-cream text-brand-dark font-sans antialiased;
+    text-rendering: optimizeLegibility;
   }
 }

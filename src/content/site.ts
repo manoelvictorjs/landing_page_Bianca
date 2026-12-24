@@ -4,7 +4,7 @@ export const siteContent: SiteContent = {
   hero: {
     name: 'Bianca S.B',
     title: 'Arte na ponta dos dedos',
-    subtitle: 'Nail design autoral em um espaço exclusivo, com foco na sua beleza.',
+    subtitle: 'Nail design autoral em [cidade], no seu horário.',
     cta: 'Reservar meu horário',
   },
   about: {
@@ -19,23 +19,35 @@ export const siteContent: SiteContent = {
   ],
   portfolio: [
     { id: '1', category: 'Alongamento', image: '/images/portfolio/foto_de_unha_1.avif' },
-    { id: '2', category: 'Francesinha', image: '/images/portfolio/foto_de_unha_2.avif' },
-    { id: '3', category: 'Nail art', image: '/images/portfolio/foto_de_unha_3.avif' },
-    { id: '4', category: 'Cromado', image: '/images/portfolio/foto_de_unha_4.avif' },
-    { id: '5', category: 'Alongamento', image: '/images/portfolio/foto_de_unha_5.avif' },
-    { id: '6', category: 'Francesinha', image: '/images/portfolio/foto_de_unha_6.avif' },
-    { id: '7', category: 'Nail art', image: '/images/portfolio/foto_de_unha_7.avif' },
-    { id: '8', category: 'Cromado', image: '/images/portfolio/foto_de_unha_8.avif' },
-    { id: '10', category: 'Alongamento', image: '/images/portfolio/foto_de_unha_10.avif' },
     { id: '11', category: 'Francesinha', image: '/images/portfolio/foto_de_unha_11.avif' },
+    { id: '5', category: 'Nail art', image: '/images/portfolio/foto_de_unha_5.avif' },
+    { id: '9', category: 'Cromado', image: '/images/portfolio/foto_de_unha_9.jpeg' },
+    { id: '10', category: 'Alongamento', image: '/images/portfolio/foto_de_unha_10.avif' },
+    { id: '7', category: 'Alongamento', image: '/images/portfolio/foto_de_unha_7.avif' },
+    { id: '8', category: 'Francesinha', image: '/images/portfolio/foto_de_unha_8.avif' },
+    { id: '3', category: 'Nail art', image: '/images/portfolio/foto_de_unha_3.avif' },
+    { id: '6', category: 'Cromado', image: '/images/portfolio/foto_de_unha_6.avif' },
+    { id: '4', category: 'Alongamento', image: '/images/portfolio/foto_de_unha_4.avif' },
   ],
   faq: [
-    { question: 'Quanto tempo dura?', answer: 'A manutenção é recomendada a cada 20 a 30 dias.' },
-    { question: 'Precisa de sinal?', answer: 'Sim, solicitamos um sinal para garantir o agendamento.' },
-    { question: 'Como cuidar em casa?', answer: 'Evite produtos abrasivos e não use as unhas como ferramentas.' },
+    {
+      question: 'Quanto tempo dura?',
+      answer: 'Manutenção recomendada a cada 20 a 30 dias.',
+    },
+    {
+      question: 'Precisa de sinal?',
+      answer: 'Sim, solicitamos um sinal via Pix para garantir o seu horário na agenda.',
+    },
+    {
+      question: 'Como cuidar em casa?',
+      answer: 'Hidrate as cutículas diariamente, evite produtos abrasivos e não use as unhas como ferramentas.',
+    },
   ],
   testimonials: [
-    { text: 'A Bianca é impecável! Nunca vi um trabalho tão detalhista.', author: 'Cliente Satisfeita' },
+    {
+      text: 'A Bianca é impecável! Saí com as unhas dos sonhos.',
+      author: 'Cliente Satisfeita',
+    },
   ],
   contact: {
     address: 'Seu endereço aqui',

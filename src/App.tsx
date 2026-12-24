@@ -6,52 +6,39 @@ import { Services } from './features/services/Services';
 import { FAQ } from './features/faq/FAQ';
 import { Testimonials } from './features/testimonials/Testimonials';
 import { Contact } from './features/contact/Contact';
-import { DripDivider } from './components/art/DripDivider';
+import { WaveDivider } from './components/art/WaveDivider';
 import { FixedWhatsAppButton } from './components/ui/FixedWhatsAppButton';
 
 function App() {
   return (
-    <main className="min-h-screen selection:bg-brand-gold selection:text-brand-dark bg-brand-cream overflow-x-hidden">
+    <main className="min-h-screen overflow-x-hidden bg-brand-cream selection:bg-brand-gold selection:text-brand-dark">
       {/* 1. Hero */}
       <Hero />
-      
-      {/* 2. Faixa Dourada */}
+
+      {/* 2. Faixa dourada */}
       <GoldenBand />
-      
+
       {/* 3. A Artista */}
       <About />
-      
+
       {/* 4. Portfólio */}
-      <div id="portfolio">
-        <Portfolio />
-      </div>
+      <Portfolio />
 
-      {/* Divisor para Seção de Serviços (Creme -> Azul Escuro) */}
-      <div className="bg-brand-cream text-brand-dark">
-        <DripDivider fill="#0B162A" />
-      </div>
-      
+      {/* Onda Creme -> Azul Escuro */}
+      <WaveDivider className="bg-brand-cream" fill="#142B42" />
+
       {/* 5. Serviços (Azul Escuro) */}
-      <div id="servicos">
-        <Services />
-      </div>
+      <Services />
 
-      {/* Divisor para FAQ (Azul Escuro -> Creme) */}
-      <div className="bg-brand-dark text-brand-cream">
-        <DripDivider fill="#FBF1EC" className="rotate-180" />
-      </div>
-      
       {/* 6. FAQ (Creme) */}
       <FAQ />
-      
-      {/* Divisor para Depoimentos (Creme -> Azul Escuro) */}
-      <div className="bg-brand-cream text-brand-dark">
-        <DripDivider fill="#0B162A" />
-      </div>
 
-      {/* 7. Depoimentos (Azul Escuro) */}
+      {/* 7. Depoimentos (Azul) */}
       <Testimonials />
-      
+
+      {/* Onda Azul -> Azul Escuro */}
+      <WaveDivider className="bg-brand-blue" fill="#142B42" />
+
       {/* 8. Contato (Azul Escuro) */}
       <div id="contato">
         <Contact />

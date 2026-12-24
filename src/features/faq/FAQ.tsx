@@ -1,40 +1,74 @@
-import { useState } from 'react';
+﻿import { useState } from 'react';
+import { AnimatePresence, motion } from 'motion/react';
 import { siteContent } from '../../content/site';
+
+const Caret = ({ open }: { open: boolean }) => (
+  <svg
+    viewBox="0 0 10 8"
+    className={`h-[8px] w-[10px] shrink-0 text-brand-dark transition-transform duration-300 ${
+      open ? 'rotate-0' : '-rotate-90'
+    }`}
+    aria-hidden="true"
+  >
+    <path d="M0 0 H10 L5 8 Z" fill="currentColor" />
+  </svg>
+);
 
 export const FAQ = () => {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-24 px-8 bg-brand-cream">
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16">
-        {/* Lado Esquerdo */}
+    <section className="bg-brand-cream pb-[72px] pt-[72px] lg:pb-[87px] lg:pt-[86px]">
+      <div className="mx-auto grid w-[calc(100%-48px)] max-w-[1056px] items-start gap-10 lg:grid-cols-[1fr_492px] lg:gap-[117px]">
+        {/* Coluna esquerda */}
         <div>
-          <p className="text-brand-dark/40 uppercase tracking-[0.2em] text-xs font-sans mb-2">Antes de vir</p>
-          <h2 className="text-5xl font-serif text-brand-dark leading-tight">
-            Dúvidas <br />
-            <span className="italic text-brand-DEFAULT">frequentes</span>
+          <p className="text-[12px] font-semibold uppercase leading-[17px] tracking-[0.28em] text-brand">
+            Antes de vir
+          </p>
+          <h2 className="mt-[12px] font-serif text-[40px] font-bold leading-[1.04] tracking-[-0.01em] text-brand-dark sm:text-[56px]">
+            Dúvidas
+            <br />
+            <span className="font-medium italic text-[1.035em] text-brand">frequentes</span>
           </h2>
         </div>
 
-        {/* Lado Direito - Acordeão */}
-        <div className="space-y-4">
-          {siteContent.faq.map((item, index) => (
-            <div key={index} className="border-b border-brand-dark/10 pb-6">
-              <button 
-                className="w-full text-left font-serif text-xl flex justify-between items-center group"
-                onClick={() => setOpenIndex(openIndex === index ? null : index)}
-              >
-                <span className={`${openIndex === index ? 'text-brand-DEFAULT' : 'text-brand-dark'}`}>
-                   {openIndex === index ? '▼' : '▶'} <span className="ml-2">{item.question}</span>
-                </span>
-              </button>
-              {openIndex === index && (
-                <div className="mt-4 pl-6 text-brand-dark/70 font-sans leading-relaxed animate-in fade-in slide-in-from-top-2 duration-300">
-                  {item.answer}
-                </div>
-              )}
-            </div>
-          ))}
+        {/* Acordeão */}
+        <div>
+          {siteContent.faq.map((item, index) => {
+            const isOpen = openIndex === index;
+            return (
+              <div key={item.question} className="border-b border-brand/35">
+                <button
+                  type="button"
+                  onClick={() => setOpenIndex(isOpen ? null : index)}
+                  aria-expanded={isOpen}
+                  className={`flex w-full items-center gap-[10px] text-left font-sans text-[16px] font-semibold leading-[1.4] text-brand-dark ${
+                    isOpen ? 'pb-[9px] pt-[20px]' : 'py-[20px]'
+                  }`}
+                >
+                  <Caret open={isOpen} />
+                  <span>{item.question}</span>
+                </button>
+
+                <AnimatePresence initial={false}>
+                  {isOpen && (
+                    <motion.div
+                      key="answer"
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: 'auto', opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.28, ease: 'easeInOut' }}
+                      className="overflow-hidden"
+                    >
+                      <p className="pb-[20px] text-[16px] leading-[1.65] text-brand-dark">
+                        {item.answer}
+                      </p>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+            );
+          })}
         </div>
       </div>
     </section>
