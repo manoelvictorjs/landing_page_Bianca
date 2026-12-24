@@ -9,7 +9,7 @@ export const siteContent: SiteContent = {
   },
   about: {
     text: 'Com anos de dedicação à arte das unhas, busco elevar a autoestima de cada cliente através de um atendimento personalizado. Especialista em técnicas modernas, prezo pela saúde, durabilidade e sofisticação em cada detalhe.',
-    image: '/images/profile/perfil.avif',
+    image: '/images/profile/foto_de_perfil.avif',
   },
   services: [
     { id: '1', name: 'Alongamento em gel', price: 'R$ 150,00', duration: '2h 30min' },
