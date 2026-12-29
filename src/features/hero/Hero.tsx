@@ -77,15 +77,15 @@ export const Hero = () => {
             </h1>
             <p className="mt-[31px] text-[19px] leading-[1.5] text-brand-cream">
               {siteContent.hero.subtitle}{' '}
-            <a
-              href={siteContent.hero.city.mapaUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline underline-offset-4 hover:text-brand-gold"
-            >
-              {siteContent.hero.city.nome}
-            </a>
-            {siteContent.hero.subtitleEnd}
+          <a
+            href={siteContent.hero.city.mapaUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-4 hover:text-brand-gold"
+          >
+            {siteContent.hero.city.nome}
+          </a>
+          {siteContent.hero.subtitleEnd}
             </p>
             <BookingButton className="mt-[29px] h-[56px] w-[310px] text-[16px]" />
           </div>
@@ -163,7 +163,16 @@ export const Hero = () => {
               <span className="font-medium italic tracking-[-0.012em] text-brand-gold">dos dedos</span>
             </h1>
             <p className="mt-6 max-w-[320px] text-[17px] leading-[1.55] text-brand-cream">
-              {siteContent.hero.subtitle} 
+              {siteContent.hero.subtitle}{' '}
+              <a
+                href={siteContent.hero.city.mapaUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline underline-offset-4 hover:text-brand-gold"
+              >
+                {siteContent.hero.city.nome}
+              </a>
+              {siteContent.hero.subtitleEnd}
             </p>
             <BookingButton className="mt-7 h-[54px] w-[280px] text-[15px]" />
           </div>
