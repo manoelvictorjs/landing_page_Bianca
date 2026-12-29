@@ -59,7 +59,7 @@ export const siteContent: SiteContent = {
     },
   ],
   contact: {
-    address: 'R. Victor Konder, 125 - Centro, Florianópolis - SC',
+    address: 'Servidão Aali, 88 - Capoeiras, Florianópolis - SC, 88085-015',
     hours: 'Seg-Sáb: 09h às 19h',
     instagram: '@_nailsbsb',
     whatsapp: '+554884611506',
