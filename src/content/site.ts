@@ -59,9 +59,10 @@ export const siteContent: SiteContent = {
     },
   ],
   contact: {
-    address: '',
+    address: 'R. Victor Konder, 125 - Centro, Florianópolis - SC',
     hours: 'Seg-Sáb: 09h às 19h',
     instagram: '@_nailsbsb',
     whatsapp: '+554884611506',
+    googleMapsEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3536.030704467554!2d-48.5492476!3d-27.5925348!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x952739343351d4eb%3A0x52467339d9f5a898!2sBianca%20SB%20-%20Nail%20Design!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr',
   },
 };

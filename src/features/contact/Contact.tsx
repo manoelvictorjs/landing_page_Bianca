@@ -14,8 +14,10 @@ export const Contact = () => {
         </h2>
 
         <p className="mt-[22px] text-[15px] leading-[1.5] text-brand-cream">
-          {address} <span className="text-brand-cream/60"></span> {hours}{' '}
-          <span className="text-brand-cream/60">·</span>{' '}
+          {address} <span className="text-brand-cream/60">·</span> {hours}
+        </p>
+        
+        <p className="mt-2 text-[15px] leading-[1.5] text-brand-cream">
           <a
             href="https://instagram.com/_nailsbsb"
             target="_blank"
@@ -26,11 +28,26 @@ export const Contact = () => {
           </a>
         </p>
 
+        {siteContent.contact.mapEmbedUrl && (
+          <div className="mx-auto mt-8 max-w-[600px] overflow-hidden rounded-2xl border border-white/10 grayscale-[0.3] transition-all hover:grayscale-0">
+            <iframe
+              src={siteContent.contact.mapEmbedUrl}
+              width="100%"
+              height="300"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Localização de Bianca S.B Nail Designer"
+            ></iframe>
+          </div>
+        )}
+
         <a
           href={formatWhatsAppMessage([])}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-[31px] inline-flex h-[56px] w-[300px] items-center justify-center gap-[8px] rounded-full bg-brand-gold text-[16px] font-semibold text-brand-dark transition-all duration-300 hover:-translate-y-0.5 hover:brightness-[1.04]"
+          className="mt-[38px] inline-flex h-[56px] w-[300px] items-center justify-center gap-[8px] rounded-full bg-brand-gold text-[16px] font-semibold text-brand-dark transition-all duration-300 hover:-translate-y-0.5 hover:brightness-[1.04]"
         >
           Chamar no WhatsApp <span aria-hidden="true">→</span>
         </a>
