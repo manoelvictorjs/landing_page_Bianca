@@ -1,32 +1,50 @@
-# React + TypeScript + Vite
+# Landing Page — Bianca S.B Nail Designer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Landing page institucional criada para a empresa de nail design da minha esposa, **Bianca S.B**. O site apresenta os serviços, o portfólio de unhas, depoimentos, dúvidas frequentes e um botão de agendamento direto pelo WhatsApp.
 
-Currently, two official plugins are available:
+## Sobre o projeto
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Página única (single page), responsiva para desktop e celular
+- Seções: Hero, faixa de serviços animada, A Artista, Portfólio, Serviços, FAQ, Depoimentos e Contato com mapa do Google
+- Links de WhatsApp com mensagem pré-formatada (inclusive com os serviços selecionados)
+- Deploy na Vercel
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [Vite](https://vite.dev/)
+- React + TypeScript
+- Tailwind CSS v3
+- Framer Motion (`motion/react`)
+- Fontes Playfair Display e Inter (`@fontsource`)
 
-## Expanding the Oxlint configuration
+## Como rodar
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+Pré-requisito: Node.js instalado.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install      # instala as dependências
+npm run dev      # inicia o servidor de desenvolvimento
+npm run build    # gera a versão de produção em dist/
+npm run preview  # pré-visualiza a build de produção
+npm run lint     # roda o linter (oxlint)
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Onde editar o conteúdo
+
+Todo o texto, preços, serviços, portfólio e dados de contato ficam centralizados em `src/content/site.ts`. As imagens estão em `public/images/`.
+
+## Estrutura
+
+```
+src/
+  components/   # faixa dourada, divisores de onda, selo, botão flutuante
+  content/      # conteúdo do site
+  features/     # seções da página (hero, about, portfolio, services, faq, testimonials, contact)
+  lib/          # helpers (links do WhatsApp)
+  types/        # tipos TypeScript
+public/         # imagens e favicon
+```
+
+## Deploy
+
+O projeto está configurado para deploy automático na Vercel a partir da branch `main`. O arquivo `vercel.json` define os headers de segurança.
