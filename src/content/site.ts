@@ -1,10 +1,19 @@
 import type { SiteContent } from '../types/index';
 
+const nomeCidade = 'Florianópolis'; // troque aqui
+
+const cidade = {
+  nome: nomeCidade,
+  mapaUrl: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(nomeCidade)}`,
+};
+
 export const siteContent: SiteContent = {
   hero: {
     name: 'Bianca S.B',
     title: 'Arte na ponta dos dedos',
-    subtitle: 'Nail design autoral em [cidade], no seu horário.',
+    subtitle: 'Nail design autoral em',
+    city: cidade,
+    subtitleEnd: ', no seu horário.',
     cta: 'Reservar meu horário',
   },
   about: {
@@ -12,10 +21,10 @@ export const siteContent: SiteContent = {
     image: '/images/profile/foto_de_perfil.avif',
   },
   services: [
-    { id: '1', name: 'Alongamento em gel', price: 'R$ 150,00', duration: '2h 30min' },
-    { id: '2', name: 'Banho de gel', price: 'R$ 90,00', duration: '1h 30min' },
-    { id: '3', name: 'Esmaltação em gel', price: 'R$ 60,00', duration: '1h' },
-    { id: '4', name: 'Nail art', price: 'A partir de R$ 10,00', duration: '15min' },
+    { id: '1', name: 'Alongamento molde f1', price: 'R$ 110,00', duration: '3h 45min' },
+    { id: '2', name: 'Banho de gel', price: 'R$ 80,00', duration: '1h 30min' },
+    { id: '3', name: 'Blindagem', price: 'R$ 60,00', duration: '1h 30min' },
+    { id: '4', name: 'Nail art', price: 'A partir de R$ 10,00', duration: '30min' },
   ],
   portfolio: [
     { id: '1', category: 'Alongamento', image: '/images/portfolio/foto_de_unha_1.avif' },
@@ -50,9 +59,9 @@ export const siteContent: SiteContent = {
     },
   ],
   contact: {
-    address: 'Seu endereço aqui',
+    address: '',
     hours: 'Seg-Sáb: 09h às 19h',
-    instagram: '@biancasb_nails',
+    instagram: '@_nailsbsb',
     whatsapp: '+554884611506',
   },
 };

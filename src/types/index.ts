@@ -22,7 +22,7 @@ export interface Testimonial {
 }
 
 export interface SiteContent {
-  hero: { name: string; title: string; subtitle: string; cta: string };
+  hero: { name: string; title: string; subtitle: string; city: { nome: string; mapaUrl: string }; subtitleEnd: string; cta: string };
   about: { text: string; image: string };
   services: Service[];
   portfolio: PortfolioItem[];

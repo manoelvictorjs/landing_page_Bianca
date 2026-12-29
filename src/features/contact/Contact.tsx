@@ -14,10 +14,10 @@ export const Contact = () => {
         </h2>
 
         <p className="mt-[22px] text-[15px] leading-[1.5] text-brand-cream">
-          {address} <span className="text-brand-cream/60">·</span> {hours}{' '}
+          {address} <span className="text-brand-cream/60"></span> {hours}{' '}
           <span className="text-brand-cream/60">·</span>{' '}
           <a
-            href="https://instagram.com/biancasb_nails"
+            href="https://instagram.com/_nailsbsb"
             target="_blank"
             rel="noopener noreferrer"
             className="transition-colors hover:text-brand-gold"
