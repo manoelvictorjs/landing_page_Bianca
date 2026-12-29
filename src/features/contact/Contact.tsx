@@ -35,9 +35,11 @@ export const Contact = () => {
               width="100%"
               height="300"
               style={{ border: 0 }}
+              allow="fullscreen"
               allowFullScreen
               loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
+              sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox allow-forms allow-presentation"
+              referrerPolicy="strict-origin-when-cross-origin"
               title="Localização de Bianca S.B Nail Designer"
             ></iframe>
           </div>
