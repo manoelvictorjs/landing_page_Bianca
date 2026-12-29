@@ -1,4 +1,4 @@
-const services = ['Gel', 'Francesinha', 'Nail art', 'Cromado', 'Alongamento'];
+const services = ['Molde f1', 'Banho de gel', 'Blindagem', 'Nail art', 'Cromado', 'Alongamento'];
 
 const Star = () => (
   <svg
@@ -13,17 +13,27 @@ const Star = () => (
   </svg>
 );
 
+const MarqueeGroup = ({ ariaHidden = false }: { ariaHidden?: boolean }) => (
+  <span
+    className="inline-flex shrink-0 items-center"
+    aria-hidden={ariaHidden || undefined}
+  >
+    {services.map((service) => (
+      <span key={service} className="inline-flex items-center">
+        {service}
+        <Star />
+      </span>
+    ))}
+  </span>
+);
+
 export const GoldenBand = () => (
   <div className="overflow-hidden border-y border-brand-dark/10 bg-brand-gold py-[9px] text-brand-dark md:py-[20px]">
-    <div className="relative -top-[0.5px] flex justify-start whitespace-nowrap pl-[0.5px] font-serif text-[42px] font-extrabold italic leading-[42px] tracking-[-0.004em] md:-top-[3px] md:justify-center md:pl-0 md:text-[28px] md:leading-[38px] md:tracking-[-0.025em]">
-      <span className="inline-flex items-center">
-        {services.map((service, index) => (
-          <span key={service} className="inline-flex items-center">
-            {index > 0 && <Star />}
-            {service}
-          </span>
-        ))}
-      </span>
+    <div className="relative -top-[0.5px] md:-top-[3px]">
+      <div className="flex w-max animate-marquee whitespace-nowrap font-serif text-[42px] font-extrabold italic leading-[42px] tracking-[-0.004em] md:text-[28px] md:leading-[38px] md:tracking-[-0.025em]">
+        <MarqueeGroup />
+        <MarqueeGroup ariaHidden />
+      </div>
     </div>
   </div>
 );
