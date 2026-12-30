@@ -28,5 +28,5 @@ export interface SiteContent {
   portfolio: PortfolioItem[];
   faq: FAQItem[];
   testimonials: Testimonial[];
-  contact: { address: string; hours: string; instagram: string; whatsapp: string; mapEmbedUrl?: string };
+  contact: { address: string; hours: string; instagram: string; whatsapp: string };
 }

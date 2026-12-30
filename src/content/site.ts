@@ -59,10 +59,9 @@ export const siteContent: SiteContent = {
     },
   ],
   contact: {
-    address: 'Servidão Aali - Capoeiras, Florianópolis - SC, 88085-015',
+    address: '',
     hours: 'Seg-Sáb: 09h às 19h',
     instagram: '@_nailsbsb',
     whatsapp: '+554884611506',
-    mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3535.4851211181655!2d-48.59020962369796!3d-27.60946282136005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9527357065365555%3A0x673d3f9e9a4f4e7d!2sServid%C3%A3o%20Aali%2C%2088%20-%20Capoeiras%2C%20Florian%C3%B3polis%20-%20SC%2C%2088085-015!5e0!3m2!1spt-BR!2sbr!4v1703882745000!5m2!1spt-BR!2sbr',
   },
 };
